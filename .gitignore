@@ -1,0 +1,15 @@
+# 敏感配置（README：勿将 .env 提交到仓库）
+.env
+.env.current
+
+# 应用生成的正式配置（可选：若仅本地使用可不提交）
+# openclaw.json
+
+# 备份与缓存
+*.bak
+__pycache__/
+*.py[cod]
+.Python
+.venv/
+venv/
+.env.*.local
